@@ -74,3 +74,6 @@ The interactive dashboard includes:
 ## Conclusion
 
 This project demonstrates how Python-based data analysis and Power BI visualization can be used to understand food delivery performance and identify useful business insights.
+## Dashboard Preview
+
+![Food Delivery Performance Dashboard](dashboard.png)
